@@ -1,11 +1,11 @@
 {
-  "name": "@cexll/codex-mcp-server",
+  "name": "@iflow-mcp/cexll-codex-mcp-server",
   "version": "1.2.5",
   "description": "MCP server for Codex CLI integration",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "codex-mcp": "dist/index.js"
+    "iflow-mcp_cexll-codex-mcp-server": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
